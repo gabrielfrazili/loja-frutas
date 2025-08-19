@@ -1,0 +1,335 @@
+/* ------------------ Importação das fontes ------------------ */
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* ------------------ Variáveis globais ------------------ */
+:root {
+  --cor-preta: black;
+}
+
+/* ------------------ Reset de estilos ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+/* ------------------ Estilo geral ------------------ */
+body {
+  background-color: white;
+}
+
+/* ------------------ Topo / Menu fixo ------------------ */
+.topo_guia {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 30px 80px 67px 82px;
+  width: 1442px;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.topo_guia_nome {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #57585c;
+}
+
+.topo_guia_links {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  align-items: center;
+}
+
+.topo_guia_links_buy {
+  border: solid #57585c;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.topo_guia a {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #57585c;
+}
+
+.topo_guia a:hover {
+  color: #0d0e0d; /* verde mais claro no hover */
+}
+
+
+
+/* ------------------ Conteúdo principal ------------------ */
+.conteudo {
+  background-color: white;
+  width: 1442px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.topo_conteudo {
+  background-image: url("img/Design\ sem\ nome\ \(6\).png");
+  height: 720px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 100px;
+}
+
+.topo_conteudo_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+  color: white;
+}
+
+.topo_conteudo_subtitulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: white;
+}
+
+.btn {
+  box-sizing: border-box;
+  background-color: black;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 25px;
+  color: white;
+  width: 246px;
+}
+
+/* ------------------ Seção de informações ------------------ */
+.conteudo_info {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  margin-bottom: 150px;
+}
+
+.conteudo_info_pera {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.conteudo_info_pera_conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: #ffffff;
+  width: 550px;
+  height: 222px;
+  margin-left: 80px;
+}
+
+.conteudo_info_pera_conteudo_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+}
+
+.conteudo_info_pera_conteudo_texto {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #828282;
+}
+
+.conteudo_info_pera_img {
+  margin-right: 120px;
+}
+
+.conteudo_info_melancia {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  align-items: center;
+}
+
+.conteudo_info_melancia_conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: #ffffff;
+  width: 550px;
+  height: 222px;
+  margin-left: 80px;
+}
+
+.conteudo_info_melancia_conteudo_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+}
+
+.conteudo_info_melancia_conteudo_texto {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #828282;
+}
+
+.conteudo_info_melancia_img {
+  margin-right: 120px;
+}
+
+/* ------------------ Catálogo ------------------ */
+.catalogo {
+  margin: 0 80px;
+  margin-bottom: 150px;
+}
+
+.catalogo_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  margin-bottom: 48px;
+}
+
+.catalogo_conteudo1_con_titulo,
+.catalogo_conteudo2_con_titulo,
+.catalogo_conteudo3_con_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.catalogo_conteudo1_con_texto1,
+.catalogo_conteudo2_con_texto1,
+.catalogo_conteudo3_con_texto1 {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  color: #828282;
+}
+
+.catalogo_conteudo1_con_texto2,
+.catalogo_conteudo2_con_texto2,
+.catalogo_conteudo3_con_texto2 {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+}
+
+.conteiner {
+  display: flex;
+  justify-content: space-between;
+}
+
+.catalogo_conteudo2_con {
+  margin-top: 24px;
+  margin-bottom: 40px;
+}
+
+.catalogo_conteudo3_con {
+  margin-top: 24px;
+}
+
+/* ------------------ Contato ------------------ */
+.contato {
+  margin: 0 80px;
+  margin-bottom: 240px;
+}
+
+.contato_tudo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contato_esquerda {
+  width: 515px;
+}
+
+.contato_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  margin-bottom: 48px;
+}
+
+.contato_tudo_primeiro,
+.contato_tudo_segundo {
+  box-sizing: border-box;
+  width: 515px;
+  margin-bottom: 48px;
+}
+
+.contato_tudo_primeiro_img,
+.contato_tudo_segundo_img {
+  margin-bottom: 10px;
+}
+
+.contato_tudo_primeiro_titulo,
+.contato_tudo_segunda_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.contato_tudo_primeiro_texto,
+.contato_tudo_segunda_texto {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: #828282;
+  margin-bottom: 10px;
+}
+
+.contato_tudo_terceiro {
+  margin-top: 4px;
+  margin-bottom: 86px;
+}
+
+/* ------------------ Rodapé ------------------ */
+footer {
+  width: 1440px;
+  height: 264px;
+  box-sizing: border-box;
+}
+
+.tudo {
+  margin: 0 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer_titulo {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.footer_texto {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #454545;
+  margin-bottom: 24px;
+}
+
+.footer_tt {
+  margin-top: 57px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.footer_direito {
+  margin-top: 47px;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
